@@ -74,9 +74,10 @@ OpenCloud is an open-source project that gives you a secure and private way to s
 |  Platform  |  Download |
 |:----------|:----------|
 | Windows | [![Download from Microsoft Store](https://img.shields.io/badge/Window%20Store-Download-20434f?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAALUlEQVR4nGNgGDTgP3YQCsUYYNSA/1jDIBQLloFiDDmaGIANjEbjfxLCYMAAALcKH8M0mI3sAAAAAElFTkSuQmCC)](https://apps.microsoft.com/detail/9pbx43hcmldq?mode=direct) |
-| macOS Apple Silicon | [![Download arm pkg](https://img.shields.io/badge/Apple%20Silicon-Download-20434f?logo=Apple&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v4.0.0/OpenCloud_Desktop-v4.0.0-macos-clang-arm64.pkg) |
-| macOS Intel | [![Download pkg](https://img.shields.io/badge/Apple%20Intel-Download-20434f?logo=Apple&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v4.0.0/OpenCloud_Desktop-v4.0.0-macos-clang-x86_64.pkg) |
-| Linux | [![Download AppImage](https://img.shields.io/badge/AppImage-Download-20434f?logo=Linux&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v4.0.0/OpenCloud_Desktop-v4.0.0-linux-gcc-x86_64.AppImage) |
+| macOS Apple Silicon | [![Download arm pkg](https://img.shields.io/badge/Apple%20Silicon-Download-20434f?logo=Apple&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v5.0.0/OpenCloud_Desktop-v5.0.0-macos-clang-arm64.pkg) |
+| macOS Intel | [![Download pkg](https://img.shields.io/badge/Apple%20Intel-Download-20434f?logo=Apple&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v5.0.0/OpenCloud_Desktop-v5.0.0-macos-clang-x86_64.pkg) |
+| Linux x86_64 | [![Download AppImage](https://img.shields.io/badge/AppImage%20x64-Download-20434f?logo=Linux&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v5.0.0/OpenCloud_Desktop-v5.0.0-linux-gcc-x86_64.AppImage) |
+| Linux ARM64 | [![Download arm AppImage](https://img.shields.io/badge/AppImage%20ARM64-Download-20434f?logo=Linux&logoColor=white)](https://github.com/opencloud-eu/desktop/releases/download/v5.0.0/OpenCloud_Desktop-v5.0.0-linux-gcc-arm64.AppImage) |
 
 
 ### 📱 Download Mobile App
